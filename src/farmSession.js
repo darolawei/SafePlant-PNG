@@ -35,7 +35,7 @@ export function farmSession(state,render,toast){
     let res;
     try{
       const controller=new AbortController();
-      const timer=setTimeout(()=>controller.abort(),path==='monitor'?30000:path==='login'?6000:12000);
+      const timer=setTimeout(()=>controller.abort(),path==='monitor'?30000:path==='login'?90000:60000);
       try{
         res=await fetch('/api/'+path,{method:body?'POST':'GET',signal:controller.signal,
           headers:{'Content-Type':'application/json',...(auth?{Authorization:'Bearer '+auth}:{})},
