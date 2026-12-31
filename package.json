@@ -1,0 +1,27 @@
+{
+  "name": "safeplant-png",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build --configLoader runner",
+    "start": "npm run build && node server/index.js",
+    "serve": "node server/index.js",
+    "test": "node --test",
+    "test:offline": "node checks/offline.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "geotiff": "^3.0.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "playwright-core": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.56.1.tgz",
+    "vite": "6.4.6"
+  }
+}

@@ -1,0 +1,24 @@
+﻿.fieldDesk{display:grid;gap:10px;min-width:0}
+.fieldDesk details summary{font-weight:700;cursor:pointer;padding:6px 0}
+.fieldDesk details[open]>summary{margin-bottom:10px}
+.fieldDesk .fieldSetup{border-top:1px solid var(--line);margin-top:14px;padding-top:8px}
+.fieldDesk .newRisk{background:#b23927;color:white;padding:2px 7px;border-radius:16px}
+.fieldDesk small{color:var(--muted);display:block}
+.fieldDesk a{color:var(--accent)}
+.fieldDesk label,.fieldDesk form button{margin-top:10px}
+.wxNumbers,.week{display:grid;gap:6px;margin:14px 0}
+.wxNumbers{grid-template-columns:repeat(3,1fr)}
+.wxNumbers div{padding:10px 6px;border-radius:10px;background:var(--bg);font-size:.8rem;text-align:center}
+.wxNumbers b{display:block;font-size:clamp(.95rem,3.8vw,1.2rem);color:var(--accent)}
+.week{grid-template-columns:repeat(7,1fr);text-align:center}
+.week div{display:flex;flex-direction:column;gap:4px;justify-content:end;height:100px}
+.week i{margin-top:auto;background:var(--water);border-radius:5px;width:65%;align-self:center}
+.fieldRisk{padding:11px 12px;margin:8px 0;border-left:4px solid var(--green);background:var(--bg);border-radius:6px}
+.fieldRisk.severity1{border-color:var(--yellow)}
+.fieldRisk.severity2{border-color:var(--red)}
+.fieldMap{display:block;width:min(100%,570px);margin:auto}
+.fieldMap path{cursor:pointer}
+.farmList{max-height:420px;overflow:auto}
+.fieldDesk article{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}
+.fieldDesk .card{display:block}
+.fieldDesk .outlook:not([open]){padding-block:8px}

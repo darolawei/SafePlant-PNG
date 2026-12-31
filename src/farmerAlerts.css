@@ -1,0 +1,36 @@
+﻿.farmBell,.issueTop,.issueBadge,.newsAuthor,.farmSwitch button{display:flex;align-items:center;gap:8px}
+.farmBell{color:var(--accent);padding:9px 12px}
+.farmBell b,.farmSwitch b{font-size:.8rem;border-radius:20px;background:var(--bg);min-width:24px;padding:2px 6px}
+.farmBell[aria-expanded=true]{border-color:var(--accent)}
+.farmBell[aria-expanded=true] svg:last-child{transform:rotate(180deg)}
+.farmInbox{display:grid;gap:12px;min-width:0;overflow-wrap:anywhere}
+.farmSwitch{display:grid;grid-template-columns:1fr 1.15fr;gap:4px;padding:4px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.farmSwitch button{justify-content:center;border:0;line-height:1.25;font-size:.92rem;color:var(--muted);padding:8px 4px;border-radius:10px}
+.farmSwitch button[aria-pressed=true]{background:var(--accent);color:var(--on)}
+.farmSwitch button[aria-pressed=true] b{background:color-mix(in srgb,currentColor 17%,transparent)}
+.fieldDesk .farmInbox article,.farmEmpty{padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:0 2px 5px #11271d08;min-width:0}
+.fieldDesk .farmInbox .farmIssue{border-left:4px solid var(--signal)}
+.farmIssue.danger{--signal:var(--red);--tint:var(--redbg)}
+.farmIssue.caution{--signal:var(--yellow);--tint:var(--yellowbg)}
+.issueTop{justify-content:space-between;flex-wrap:wrap;margin-bottom:5px}
+.farmInbox h3{font-size:1.1rem;line-height:1.3}
+.issueBadge{background:var(--tint);font-size:.8rem;padding:5px 10px;border-radius:18px;font-weight:700;gap:6px}
+.issueBadge svg{height:16px;width:16px;color:color-mix(in srgb,var(--signal) 65%,var(--ink))}
+.issueReasons{font-weight:650;margin:14px 0 8px}
+.issueAction{background:var(--bg);border-radius:10px;padding:12px 14px;font-size:.96rem;line-height:1.5}
+.issueAction strong{color:var(--accent);font-size:.85rem}
+.issueAction p{margin:4px 0 0}
+.fieldDesk .farmIssue details summary{color:var(--accent);padding:13px 0 0;min-height:38px;font-size:.92rem}
+.farmIssue details p,.farmerNews p{line-height:1.55}
+.newsAuthor{gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.newsAuthor svg{padding:9px;border-radius:12px;width:40px;height:40px;color:var(--accent);background:var(--bg);flex:none}
+.farmerNews .row{align-items:stretch;flex-direction:column;font-size:.92rem}
+.farmerNews button{overflow-wrap:anywhere}
+.farmEmpty{display:grid;justify-items:center;gap:6px;text-align:center;margin:0}
+.farmEmpty svg{color:var(--accent)}
+@media(max-width:400px){
+  .fieldDesk .farmInbox article{padding:12px}
+  .farmSwitch button{gap:4px;font-size:.84rem}
+  .farmBell{gap:5px;padding-inline:8px}
+  .farmSwitch b{padding-inline:4px;min-width:20px}
+}

@@ -1,0 +1,16 @@
+﻿{
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "name": "SafePlant PNG",
+  "short_name": "SafePlant",
+  "description": "Plan crops, monitor weather and send farm reports, including offline.",
+  "display": "standalone",
+  "background_color": "#08121e",
+  "theme_color": "#10473b",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

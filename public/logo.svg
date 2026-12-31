@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 108" role="img" aria-label="SafePlant">
+ <path fill="#0e403e" stroke="#76e8bb" stroke-width="5" d="M50 4Q73 16 94 17V49Q94 83 50 104Q6 83 6 49V17Q27 16 50 4Z"/>
+ <circle cx="34" cy="33" r="11" fill="#ffc857"/>
+ <path fill="#a7f780" d="M48 61Q42 28 82 25Q81 57 54 58L70 38Z"/>
+ <path fill="#54deb2" d="M48 74Q18 74 16 48Q45 48 48 67L29 56Z"/>
+ <path fill="none" stroke="#b4fbd8" stroke-linecap="round" stroke-width="5" d="M49 84Q42 58 63 44M30 80Q52 69 71 78"/>
+</svg>
