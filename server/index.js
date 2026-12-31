@@ -219,4 +219,4 @@ if(process.env.SAFEPLANT_ORIGIN){
   if(origin.protocol!=='https:')throw Error('Use an HTTPS origin for remote installations');
   origins.push(origin.origin);
 }
-server.listen(port,'127.0.0.1',()=>console.log('SafePlant PNG: http://localhost:'+port));
+server.listen(port,process.env.HOST||'0.0.0.0',()=>console.log('SafePlant PNG listening on '+port));
